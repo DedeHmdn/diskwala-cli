@@ -20,7 +20,7 @@ node diskwala.js upload video.mkv
 
 ## Kenapa butuh cookie
 
-Hasil probe langsung ke API DiskWala (Desember 2026):
+Hasil uji langsung ke API DiskWala (Desember 2026):
 
 - `POST https://udapi.diskwala.com/api/v1/file/s3/presign` → `401 {"message":"Please login again"}`
 - `POST .../file/add_file` → `401`, `POST .../file/get_files` → `401`, `POST .../file/sign` → `401`
