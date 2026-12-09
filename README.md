@@ -1,6 +1,6 @@
-# diskwala-cli
+# diskwala
 
-CLI Node.js tanpa dependensi untuk DiskWala: unggah file, ambil share link, cek metadata, dan unduh file lewat sesi web.
+CLI tanpa dependensi untuk DiskWala: unggah file, ambil share link, cek metadata, dan unduh file lewat sesi web.
 
 ```
 node diskwala.js upload video.mkv
