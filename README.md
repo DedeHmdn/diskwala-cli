@@ -45,6 +45,10 @@ node diskwala.js --help
 
 ## Ambil cookie
 
+Panduan langkah demi langkah, termasuk contoh format cookie, ada di [TUTORIAL.md](TUTORIAL.md).
+
+Singkatnya:
+
 1. Buka `https://www.diskwala.com` dan login dengan Google.
 2. Buka DevTools → Application → Cookies → `https://www.diskwala.com`.
 3. Salin cookie sesi (biasanya bernama `token`) sebagai `nama=nilai`.
